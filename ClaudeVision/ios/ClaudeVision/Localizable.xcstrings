@@ -1,0 +1,5563 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "\"Device unavailable\" or \"session keeps stopping\": turn the glasses off and on with the power switch, then reselect Meta Ray-Ban": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Device unavailable» o «la sesión se sigue deteniendo»: apaga y enciende las gafas con el interruptor"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"Device unavailable\" or \"session keeps stopping\": turn the glasses off and on with the power switch"
+          }
+        }
+      }
+    },
+    "%.1fs": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "%@ está pensando": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is thinking"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está pensando"
+          }
+        }
+      }
+    },
+    "%@ responde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is answering"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ responde"
+          }
+        }
+      }
+    },
+    "%@ tardó demasiado. Pregunta otra vez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ took too long. Ask again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ tardó demasiado. Pregunta otra vez."
+          }
+        }
+      }
+    },
+    "%@ te responde al oído": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ answers in your ear"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ te responde al oído"
+          }
+        }
+      }
+    },
+    "%@, con %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, with %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, con %2$@"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "+%lld": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "1. Crear mi clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Create my key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Crear mi clave"
+          }
+        }
+      }
+    },
+    "18790": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "2. Pega la clave aquí": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Paste the key here"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Pega la clave aquí"
+          }
+        }
+      }
+    },
+    "3. Guardar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. Save"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. Guardar"
+          }
+        }
+      }
+    },
+    "A real photo from the glasses, sharper; takes a bit longer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto real de las gafas, más nítida; tarda un poco más"
+          }
+        }
+      }
+    },
+    "A soft pulse in the glasses until Claude answers": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un pulso suave en las gafas hasta que Claude contesta"
+          }
+        }
+      }
+    },
+    "API Key": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API"
+          }
+        }
+      }
+    },
+    "Abre Strix en tu PC": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Strix on your PC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Strix en tu PC"
+          }
+        }
+      }
+    },
+    "Access Token": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token de acceso"
+          }
+        }
+      }
+    },
+    "Acepta en Meta AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept in Meta AI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acepta en Meta AI"
+          }
+        }
+      }
+    },
+    "Acepto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I agree"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acepto"
+          }
+        }
+      }
+    },
+    "Activa Micrófono y Voz para Strix en Ajustes del iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Microphone and Speech for Strix in iPhone Settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa Micrófono y Voz para Strix en Ajustes del iPhone."
+          }
+        }
+      }
+    },
+    "Activa el micrófono en Ajustes del iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on the microphone in iPhone Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa el micrófono en Ajustes del iPhone"
+          }
+        }
+      }
+    },
+    "Activa la cámara para Strix en Ajustes del iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on the camera for Strix in iPhone Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa la cámara para Strix en Ajustes del iPhone"
+          }
+        }
+      }
+    },
+    "Active: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activo: %@"
+          }
+        }
+      }
+    },
+    "Add Custom Mode": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar modo personalizado"
+          }
+        }
+      }
+    },
+    "Add address and token": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega la dirección y el token"
+          }
+        }
+      }
+    },
+    "Address": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección"
+          }
+        }
+      }
+    },
+    "Ahora no": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not now"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no"
+          }
+        }
+      }
+    },
+    "Ajustes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Al oír su nombre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When it hears its name"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al oír su nombre"
+          }
+        }
+      }
+    },
+    "Algo falló": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo falló"
+          }
+        }
+      }
+    },
+    "Always": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siempre"
+          }
+        }
+      }
+    },
+    "Anthropic dice que hay demasiadas preguntas. Espera un momento.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic says there are too many requests. Wait a moment."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic dice que hay demasiadas preguntas. Espera un momento."
+          }
+        }
+      }
+    },
+    "Anthropic está saturado. Prueba en un momento.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic is busy. Try again in a moment."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic está saturado. Prueba en un momento."
+          }
+        }
+      }
+    },
+    "Apaga la cámara en Ajustes o quita tus claves cuando quieras. Para retirar tu permiso, abre la guía y toca Ahora no.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off the camera in Settings or remove your keys at any time. To withdraw your permission, open the guide and tap Not now."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apaga la cámara en Ajustes o quita tus claves cuando quieras. Para retirar tu permiso, abre la guía y toca Ahora no."
+          }
+        }
+      }
+    },
+    "Apagada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagada"
+          }
+        }
+      }
+    },
+    "App won't open after a week: free Apple IDs re-sign every 7 days — re-run ./setup.sh with the iPhone plugged in": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app no abre después de una semana: con un Apple ID gratuito hay que volver a firmarla cada 7 días; vuelve a ejecutar ./setup.sh con el iPhone conectado"
+          }
+        }
+      }
+    },
+    "Approve VisionClaude in the Meta AI app (Settings → Connect Glasses via Meta AI).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aprueba Strix en la app Meta AI (Configuración → Conectar gafas con Meta AI)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Approve Strix in the Meta AI app (Settings → Connect Glasses via Meta AI)."
+          }
+        }
+      }
+    },
+    "Aprueba Strix en la app Meta AI.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Approve Strix in the Meta AI app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aprueba Strix en la app Meta AI."
+          }
+        }
+      }
+    },
+    "Apágalas y enciéndelas con su interruptor.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn them off and on with their switch."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apágalas y enciéndelas con su interruptor."
+          }
+        }
+      }
+    },
+    "Assistants": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asistentes"
+          }
+        }
+      }
+    },
+    "Audio input not ready — try again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La entrada de audio no está lista; inténtalo de nuevo"
+          }
+        }
+      }
+    },
+    "Auto": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        }
+      }
+    },
+    "Avanzado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Advanced"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanzado"
+          }
+        }
+      }
+    },
+    "Away Host": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Host fuera de casa"
+          }
+        }
+      }
+    },
+    "Back in VisionClaude, set Camera Source to Meta Ray-Ban": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De vuelta en Strix, espera a ver la batería"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back in Strix, wait for the battery to appear"
+          }
+        }
+      }
+    },
+    "Batería de las gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses battery"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería de las gafas"
+          }
+        }
+      }
+    },
+    "Batería y tokens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery and tokens"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería y tokens"
+          }
+        }
+      }
+    },
+    "Bien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bien"
+          }
+        }
+      }
+    },
+    "Button only": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo botón"
+          }
+        }
+      }
+    },
+    "Cada ojo es un asistente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each eye is an assistant"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada ojo es un asistente"
+          }
+        }
+      }
+    },
+    "Callar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop talking"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Callar"
+          }
+        }
+      }
+    },
+    "Cambiar límite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change limit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar límite"
+          }
+        }
+      }
+    },
+    "Camera": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara"
+          }
+        }
+      }
+    },
+    "Camera Source": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente de cámara"
+          }
+        }
+      }
+    },
+    "Camera off · Claude won't look": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara apagada · Claude no va a mirar"
+          }
+        }
+      }
+    },
+    "Camera on when you ask · say “what's this?” or double-press": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara se prende cuando lo pides · di «¿qué es esto?» o presiona dos veces"
+          }
+        }
+      }
+    },
+    "Camera permission denied. Grant it in the Meta AI app.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se negó el permiso de la cámara. Otórgalo en la app Meta AI."
+          }
+        }
+      }
+    },
+    "Camera: always": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara: siempre"
+          }
+        }
+      }
+    },
+    "Camera: auto": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara: auto"
+          }
+        }
+      }
+    },
+    "Camera: off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara: apagada"
+          }
+        }
+      }
+    },
+    "Can't reach it": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No responde"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Cancelar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Cargando": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charging"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando"
+          }
+        }
+      }
+    },
+    "Casi no te oigo. Habla más fuerte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I can barely hear you. Speak louder"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casi no te oigo. Habla más fuerte"
+          }
+        }
+      }
+    },
+    "Cerrar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        }
+      }
+    },
+    "Cerrar cámara": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close camera"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar cámara"
+          }
+        }
+      }
+    },
+    "Channel Token": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token del canal"
+          }
+        }
+      }
+    },
+    "ChatGPT Model": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo de ChatGPT"
+          }
+        }
+      }
+    },
+    "ChatGPT sent an empty answer.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT mandó una respuesta vacía."
+          }
+        }
+      }
+    },
+    "ChatGPT, Dot": {
+      "shouldTranslate": false
+    },
+    "Claude": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "Claude never takes pictures, not even on a double press.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude nunca toma fotos, ni aunque presiones dos veces."
+          }
+        }
+      }
+    },
+    "Claude, Duet": {
+      "shouldTranslate": false
+    },
+    "Clave guardada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key saved"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave guardada"
+          }
+        }
+      }
+    },
+    "Color": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
+          }
+        }
+      }
+    },
+    "Comprobando…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobando…"
+          }
+        }
+      }
+    },
+    "Conecta a %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta a %@"
+          }
+        }
+      }
+    },
+    "Conecta las gafas para ver su batería": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect the glasses to see their battery"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta las gafas para ver su batería"
+          }
+        }
+      }
+    },
+    "Conecta primero las gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect the glasses first"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta primero las gafas"
+          }
+        }
+      }
+    },
+    "Conecta tu PC": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your PC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta tu PC"
+          }
+        }
+      }
+    },
+    "Conecta tus gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta tus gafas"
+          }
+        }
+      }
+    },
+    "Conectada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectada"
+          }
+        }
+      }
+    },
+    "Conectadas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectadas"
+          }
+        }
+      }
+    },
+    "Conectado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Conectando…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        }
+      }
+    },
+    "Conectar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        }
+      }
+    },
+    "Conectar gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar gafas"
+          }
+        }
+      }
+    },
+    "Connect": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        }
+      }
+    },
+    "Connect Glasses via Meta AI": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar gafas con Meta AI"
+          }
+        }
+      }
+    },
+    "Connect to this Mac?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Conectar a esta PC?"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to this PC?"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Connecting...": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando..."
+          }
+        }
+      }
+    },
+    "Conéctalas una sola vez": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect them just once"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conéctalas una sola vez"
+          }
+        }
+      }
+    },
+    "Copied!": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Copiado!"
+          }
+        }
+      }
+    },
+    "Couldn't create the glasses camera. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo iniciar la cámara de las gafas. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Cuando preguntas, tu pregunta y, si hace falta ver, una foto de las gafas. Dot las envía a OpenAI. Duet las envía a Anthropic o a tu propia PC, si la conectaste.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you ask, your question and, if it needs to see, a photo from the glasses. Dot sends them to OpenAI. Duet sends them to Anthropic, or to your own PC if you connected it."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando preguntas, tu pregunta y, si hace falta ver, una foto de las gafas. Dot las envía a OpenAI. Duet las envía a Anthropic o a tu propia PC, si la conectaste."
+          }
+        }
+      }
+    },
+    "Custom": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalizado"
+          }
+        }
+      }
+    },
+    "Cuándo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuándo"
+          }
+        }
+      }
+    },
+    "Cámara": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara"
+          }
+        }
+      }
+    },
+    "Cámara apagada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera off"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara apagada"
+          }
+        }
+      }
+    },
+    "Cámara de las gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses camera"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara de las gafas"
+          }
+        }
+      }
+    },
+    "Cárgalas pronto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge them soon"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cárgalas pronto"
+          }
+        }
+      }
+    },
+    "DAT Developer Docs": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentación de DAT para desarrolladores"
+          }
+        }
+      }
+    },
+    "Developer Mode Configuration": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración del Modo de desarrollador"
+          }
+        }
+      }
+    },
+    "Di «Oye %@»": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say “Hey %@”"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di «Oye %@»"
+          }
+        }
+      }
+    },
+    "Disconnected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconectado"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Download Meta AI App": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar la app Meta AI"
+          }
+        }
+      }
+    },
+    "Duet envió una respuesta vacía.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet sent an empty answer."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet envió una respuesta vacía."
+          }
+        }
+      }
+    },
+    "Duet no puede ayudar con eso.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet can't help with that."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet no puede ayudar con eso."
+          }
+        }
+      }
+    },
+    "El chat se borra al cerrar la app o al tocar Nueva conversación. Tus claves quedan en el llavero de este iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The chat is erased when you close the app or tap New conversation. Your keys stay in this iPhone's keychain."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El chat se borra al cerrar la app o al tocar Nueva conversación. Tus claves quedan en el llavero de este iPhone."
+          }
+        }
+      }
+    },
+    "El iPhone la convierte en texto. Si tu idioma no se puede reconocer en el iPhone, lo hace Apple. Strix no guarda el audio.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The iPhone turns it into text. If your language can't be recognized on the iPhone, Apple does it. Strix doesn't keep the audio."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El iPhone la convierte en texto. Si tu idioma no se puede reconocer en el iPhone, lo hace Apple. Strix no guarda el audio."
+          }
+        }
+      }
+    },
+    "El micrófono no responde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The microphone isn't responding"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El micrófono no responde"
+          }
+        }
+      }
+    },
+    "ElevenLabs API key": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API de ElevenLabs"
+          }
+        }
+      }
+    },
+    "ElevenLabs TTS": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "En pausa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pausa"
+          }
+        }
+      }
+    },
+    "Enter your Mac's IP address in Settings → Host (it's shown on the dashboard at http://localhost:18790 on your Mac).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe la IP de tu PC en Configuración → Host (aparece en el dashboard, en http://localhost:18790 en tu PC)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your PC's IP address in Settings → Host (it's shown on the dashboard at http://localhost:18790 on your PC)."
+          }
+        }
+      }
+    },
+    "Entrar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrar"
+          }
+        }
+      }
+    },
+    "Enviar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
+          }
+        }
+      }
+    },
+    "Error: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error: %@"
+          }
+        }
+      }
+    },
+    "Escanea el código": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanea el código"
+          }
+        }
+      }
+    },
+    "Escanear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear"
+          }
+        }
+      }
+    },
+    "Escribe a %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write to %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe a %@"
+          }
+        }
+      }
+    },
+    "Escuchar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar"
+          }
+        }
+      }
+    },
+    "Ese código no es de Strix": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That code isn't from Strix"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ese código no es de Strix"
+          }
+        }
+      }
+    },
+    "Espera un momento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wait a moment"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera un momento"
+          }
+        }
+      }
+    },
+    "Estado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Esto ven tus gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is what your glasses see"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto ven tus gafas"
+          }
+        }
+      }
+    },
+    "Every question gets a photo. Faster; uses more battery and the glasses' light stays on.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada pregunta lleva foto. Contesta más rápido, pero gasta más batería y la luz de las gafas queda prendida."
+          }
+        }
+      }
+    },
+    "Every question gets a photo; faster, uses more battery": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada pregunta lleva foto; más rápido, gasta más batería"
+          }
+        }
+      }
+    },
+    "Everything it hears, including other people": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo lo que oye, incluida otra gente"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falló"
+          }
+        }
+      }
+    },
+    "Falta su clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key missing"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta su clave"
+          }
+        }
+      }
+    },
+    "Falta tu permiso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your permission is missing"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta tu permiso"
+          }
+        }
+      }
+    },
+    "Falta tu permiso o la clave de %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your permission or %@'s key is missing."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta tu permiso o la clave de %@."
+          }
+        }
+      }
+    },
+    "Follow the in-app pairing flow to connect your glasses via Bluetooth": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sigue los pasos de vinculación en la app para conectar tus gafas por Bluetooth"
+          }
+        }
+      }
+    },
+    "Foto de prueba": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test photo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto de prueba"
+          }
+        }
+      }
+    },
+    "Foto enviada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo sent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto enviada"
+          }
+        }
+      }
+    },
+    "Frame Interval": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo de cuadros"
+          }
+        }
+      }
+    },
+    "Gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas"
+          }
+        }
+      }
+    },
+    "Gafas Meta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meta glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas Meta"
+          }
+        }
+      }
+    },
+    "Gafas: %@. Probar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses: %@. Test"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas: %@. Probar"
+          }
+        }
+      }
+    },
+    "Gafas: %@. Sin internet. Ver estado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses: %@. No internet. See status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas: %@. Sin internet. Ver estado"
+          }
+        }
+      }
+    },
+    "Gafas: %@. Ver estado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses: %@. See status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas: %@. Ver estado"
+          }
+        }
+      }
+    },
+    "Gateway Connection": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conexión al gateway"
+          }
+        }
+      }
+    },
+    "Gateway is reachable": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El gateway responde"
+          }
+        }
+      }
+    },
+    "Glasses firmware update required — update them in the Meta AI app.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las gafas necesitan una actualización de firmware; actualízalos en la app Meta AI."
+          }
+        }
+      }
+    },
+    "Glasses need update: open Meta AI and install the firmware update (Meta's SDK needs glasses firmware V130+)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las gafas necesitan actualización: abre Meta AI e instala la actualización de firmware (el SDK de Meta requiere firmware V130 o posterior)"
+          }
+        }
+      }
+    },
+    "Glasses paired and connected via Meta AI app": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lentes vinculados y conectados con la app Meta AI"
+          }
+        }
+      }
+    },
+    "Glasses session keeps stopping. Turn the glasses off and on with the power switch, check Developer Mode in Meta AI, then reselect Meta Ray-Ban.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La sesión de las gafas se sigue deteniendo. Apaga y enciende las gafas con el interruptor, revisa el Modo de desarrollador en Meta AI."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses session keeps stopping. Turn the glasses off and on with the power switch, check Developer Mode in Meta AI."
+          }
+        }
+      }
+    },
+    "Habla ahora. Luego te escucharás": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speak now. Then you'll hear yourself"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habla ahora. Luego te escucharás"
+          }
+        }
+      }
+    },
+    "Hablar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hablar"
+          }
+        }
+      }
+    },
+    "Hey Claude": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oye Duet"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hey Duet"
+          }
+        }
+      }
+    },
+    "High-quality photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos en alta calidad"
+          }
+        }
+      }
+    },
+    "Home Assistant": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "Host": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "Icon": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ícono"
+          }
+        }
+      }
+    },
+    "Idioma": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        }
+      }
+    },
+    "In the Meta AI app, go to:\nSettings → App Info, then tap the app version number 5 times": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En la app Meta AI, ve a:\nConfiguración → Información de la app y toca 5 veces el número de versión"
+          }
+        }
+      }
+    },
+    "Internet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Internet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Internet"
+          }
+        }
+      }
+    },
+    "Invalid response from server": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta no válida del servidor"
+          }
+        }
+      }
+    },
+    "JPEG Quality": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calidad JPEG"
+          }
+        }
+      }
+    },
+    "La PC es opcional. El iPhone y la PC deben usar el mismo Wi-Fi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The PC is optional. The iPhone and the PC must use the same Wi-Fi."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La PC es opcional. El iPhone y la PC deben usar el mismo Wi-Fi."
+          }
+        }
+      }
+    },
+    "La clave de Anthropic no es válida.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Anthropic key isn't valid."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave de Anthropic no es válida."
+          }
+        }
+      }
+    },
+    "La clave se guarda solo en el llavero de este iPhone. %@ cobra su uso aparte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The key is stored only in this iPhone's keychain. %@ bills its use separately."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave se guarda solo en el llavero de este iPhone. %@ cobra su uso aparte."
+          }
+        }
+      }
+    },
+    "La cámara está en pausa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The camera is paused"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara está en pausa"
+          }
+        }
+      }
+    },
+    "Las gafas no responden": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The glasses aren't responding"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las gafas no responden"
+          }
+        }
+      }
+    },
+    "Licencias": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencias"
+          }
+        }
+      }
+    },
+    "Lista": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista"
+          }
+        }
+      }
+    },
+    "Listas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listas"
+          }
+        }
+      }
+    },
+    "Listen": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar"
+          }
+        }
+      }
+    },
+    "Listening": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando"
+          }
+        }
+      }
+    },
+    "Listening · tap to send now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando · toca para enviar ya"
+          }
+        }
+      }
+    },
+    "Listo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Lo que le digas a Duet y lo que vean las gafas irá a %@. Acepta solo un código de tu propia computadora.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you tell Duet and what the glasses see will go to %@. Only accept a code from your own computer."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo que le digas a Duet y lo que vean las gafas irá a %@. Acepta solo un código de tu propia computadora."
+          }
+        }
+      }
+    },
+    "Looks when you ask (“what's this?”, “look”) or double-press, then turns off.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira cuando lo pides («¿qué es esto?», «mira») o presionas dos veces, y luego se apaga."
+          }
+        }
+      }
+    },
+    "Looks when you ask or double-press; saves battery": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira cuando lo pides o presionas dos veces; ahorra batería"
+          }
+        }
+      }
+    },
+    "Mac": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "Mac IP, e.g. 192.168.1.20": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP de la PC, p. ej. 192.168.1.20"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PC IP, e.g. 192.168.1.20"
+          }
+        }
+      }
+    },
+    "Make sure glasses are fully updated (Meta AI app will prompt if needed)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asegúrate de que las gafas estén actualizados (la app Meta AI te avisará si hace falta)"
+          }
+        }
+      }
+    },
+    "Message...": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mensaje..."
+          }
+        }
+      }
+    },
+    "Meta AI app installed on this iPhone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Meta AI instalada en este iPhone"
+          }
+        }
+      }
+    },
+    "Meta Ray-Ban Glasses": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses"
+          }
+        }
+      }
+    },
+    "Meta Ray-Ban Setup": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar las gafas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses setup"
+          }
+        }
+      }
+    },
+    "Meta Ray-Ban Smart Glasses or Ray-Ban Display glasses": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meta AI glasses (Oakley Meta or Ray-Ban Meta)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gafas Meta con IA (Oakley Meta o Ray-Ban Meta)"
+          }
+        }
+      }
+    },
+    "Meta SDK on GitHub": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SDK de Meta en GitHub"
+          }
+        }
+      }
+    },
+    "Meta SDK update required for these glasses.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estos gafas requieren una actualización del SDK de Meta."
+          }
+        }
+      }
+    },
+    "Mi PC": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My PC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi PC"
+          }
+        }
+      }
+    },
+    "Mic: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micrófono: %@"
+          }
+        }
+      }
+    },
+    "Micrófono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Microphone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micrófono"
+          }
+        }
+      }
+    },
+    "Mira algo…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look at something…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira algo…"
+          }
+        }
+      }
+    },
+    "Mira solo cuando se lo pides.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looks only when you ask."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira solo cuando se lo pides."
+          }
+        }
+      }
+    },
+    "Mirando": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looking"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mirando"
+          }
+        }
+      }
+    },
+    "Mode Name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre del modo"
+          }
+        }
+      }
+    },
+    "Modelo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo"
+          }
+        }
+      }
+    },
+    "Más tarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Later"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más tarde"
+          }
+        }
+      }
+    },
+    "Nada sale de tu iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing leaves your iPhone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada sale de tu iPhone"
+          }
+        }
+      }
+    },
+    "Never takes pictures": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nunca toma fotos"
+          }
+        }
+      }
+    },
+    "New Custom Mode": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo modo personalizado"
+          }
+        }
+      }
+    },
+    "No Device": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin dispositivo"
+          }
+        }
+      }
+    },
+    "No Name Said": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin nombre"
+          }
+        }
+      }
+    },
+    "No camera available on this device": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay cámara disponible en este dispositivo"
+          }
+        }
+      }
+    },
+    "No device found: glasses powered on, arms unfolded, connected to this iPhone in Meta AI": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No encuentra las gafas: deben estar encendidos, con las patillas abiertas y conectados a este iPhone en Meta AI"
+          }
+        }
+      }
+    },
+    "No llegó la foto. Prueba otra vez": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The photo didn't arrive. Try again"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No llegó la foto. Prueba otra vez"
+          }
+        }
+      }
+    },
+    "No system prompt": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin instrucciones del sistema"
+          }
+        }
+      }
+    },
+    "Normal": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "Not Connected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conectar"
+          }
+        }
+      }
+    },
+    "Not Registered": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin registrar"
+          }
+        }
+      }
+    },
+    "Nothing until you press the mic or the glasses button": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada hasta que tocas el micrófono o el botón de las gafas"
+          }
+        }
+      }
+    },
+    "Nueva conversación": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New conversation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva conversación"
+          }
+        }
+      }
+    },
+    "Nunca toma fotos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never takes photos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nunca toma fotos."
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagada"
+          }
+        }
+      }
+    },
+    "Once connected, the camera feed from your glasses will appear in VisionClaude": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya conectadas, di «Oye Dot» u «Oye Duet»"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once connected, say “Hey Dot” or “Hey Duet”"
+          }
+        }
+      }
+    },
+    "Only what starts with “Hey Claude”, plus the button": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo lo que empieza con «Oye Duet», y el botón"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only what starts with “Hey Duet”, plus the button"
+          }
+        }
+      }
+    },
+    "Opcional": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcional"
+          }
+        }
+      }
+    },
+    "Open the Meta AI app on your iPhone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la app Meta AI en tu iPhone"
+          }
+        }
+      }
+    },
+    "OpenAI Key": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de OpenAI"
+          }
+        }
+      }
+    },
+    "OpenAI says there's no credit left or too many requests.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI dice que no queda saldo o que hubo demasiadas solicitudes."
+          }
+        }
+      }
+    },
+    "Optional: your-mac.tailnet.ts.net": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcional: tu-mac.tailnet.ts.net"
+          }
+        }
+      }
+    },
+    "Paired": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinculados"
+          }
+        }
+      }
+    },
+    "Parar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parar"
+          }
+        }
+      }
+    },
+    "Paso %lld de 4": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step %lld of 4"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paso %lld de 4"
+          }
+        }
+      }
+    },
+    "Pause Threshold": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa antes de enviar"
+          }
+        }
+      }
+    },
+    "Personas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "People"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personas"
+          }
+        }
+      }
+    },
+    "Poner límite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set a limit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poner límite"
+          }
+        }
+      }
+    },
+    "Poner mi clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add my key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poner mi clave"
+          }
+        }
+      }
+    },
+    "Ponte las gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put on the glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponte las gafas"
+          }
+        }
+      }
+    },
+    "Por tu PC no se cuentan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not counted through your PC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por tu PC no se cuentan"
+          }
+        }
+      }
+    },
+    "Port": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "Prerequisites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requisitos"
+          }
+        }
+      }
+    },
+    "Press to talk": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presiona para hablar"
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa"
+          }
+        }
+      }
+    },
+    "Privacidad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        }
+      }
+    },
+    "Privacidad y licencias": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy and licenses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad y licencias"
+          }
+        }
+      }
+    },
+    "Probar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar"
+          }
+        }
+      }
+    },
+    "Quedan %lld %% de tus tokens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%% of your tokens left"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quedan %lld %% de tus tokens"
+          }
+        }
+      }
+    },
+    "Quick Actions (comma-separated)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acciones rápidas (separadas por comas)"
+          }
+        }
+      }
+    },
+    "Quitar la clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove the key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar la clave"
+          }
+        }
+      }
+    },
+    "Qué se envía": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is sent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué se envía"
+          }
+        }
+      }
+    },
+    "Qué se guarda": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is kept"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué se guarda"
+          }
+        }
+      }
+    },
+    "Ray-Ban Setup": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar las gafas"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glasses setup"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Receiving stream...": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recibiendo video..."
+          }
+        }
+      }
+    },
+    "Registered": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrado"
+          }
+        }
+      }
+    },
+    "Registration": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        }
+      }
+    },
+    "Registration failed: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falló el registro: %@"
+          }
+        }
+      }
+    },
+    "Registration fails: check Developer Mode is still ON in Meta AI (updates can turn it off). Meta AI keeps one Developer Mode app at a time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falla el registro: revisa que el Modo de desarrollador siga activado en Meta AI (las actualizaciones pueden desactivarlo). Meta AI solo admite una app en Modo de desarrollador a la vez"
+          }
+        }
+      }
+    },
+    "Restart your glasses with the power switch: off, wait 5 seconds, on": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reinicia tus gafas con el interruptor: apágalos, espera 5 segundos y enciéndelos"
+          }
+        }
+      }
+    },
+    "Return to VisionClaude": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regresa a Strix"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return to Strix"
+          }
+        }
+      }
+    },
+    "Revisa el Wi-Fi o los datos del iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the iPhone's Wi-Fi or mobile data"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisa el Wi-Fi o los datos del iPhone"
+          }
+        }
+      }
+    },
+    "Saltar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saltar"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "Say “Hey Claude”, or tap to talk": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di «Oye Duet» o toca para hablar"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say “Hey Duet”, or tap to talk"
+          }
+        }
+      }
+    },
+    "Say “Oye Claude”. For a more natural voice, download an enhanced Spanish voice in Settings → Accessibility → Spoken Content → Voices → Spanish.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di «Oye Duet». Para una voz más natural, descarga una voz mejorada en español en Configuración → Accesibilidad → Contenido hablado (o Contenido leído) → Voces → Español."
+          }
+        }
+      }
+    },
+    "Se borra este chat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This chat will be erased."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borra este chat."
+          }
+        }
+      }
+    },
+    "Server error (%lld): %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error del servidor (%lld): %@"
+          }
+        }
+      }
+    },
+    "Servidor y casa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server and home"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor y casa"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración"
+          }
+        }
+      }
+    },
+    "Setup Instructions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrucciones de configuración"
+          }
+        }
+      }
+    },
+    "Si hablas con Dot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you talk to Dot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si hablas con Dot"
+          }
+        }
+      }
+    },
+    "Si hablas con Duet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you talk to Duet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si hablas con Duet"
+          }
+        }
+      }
+    },
+    "Siempre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Always"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siempre"
+          }
+        }
+      }
+    },
+    "Sign in with your Meta account": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión con tu cuenta de Meta"
+          }
+        }
+      }
+    },
+    "Siguiente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente"
+          }
+        }
+      }
+    },
+    "Sin conexión": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conexión"
+          }
+        }
+      }
+    },
+    "Sin dato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reading"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin dato"
+          }
+        }
+      }
+    },
+    "Sin gafas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No glasses"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin gafas"
+          }
+        }
+      }
+    },
+    "Sin internet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No internet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin internet"
+          }
+        }
+      }
+    },
+    "Sin límite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No limit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin límite"
+          }
+        }
+      }
+    },
+    "Solo con botón": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Button only"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo con botón"
+          }
+        }
+      }
+    },
+    "Solo cuando preguntas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only when you ask"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo cuando preguntas"
+          }
+        }
+      }
+    },
+    "Sonando…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playing…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonando…"
+          }
+        }
+      }
+    },
+    "Sonido": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido"
+          }
+        }
+      }
+    },
+    "Sonido al pensar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound while thinking"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido al pensar"
+          }
+        }
+      }
+    },
+    "Sound while thinking": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido mientras piensa"
+          }
+        }
+      }
+    },
+    "Source": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente"
+          }
+        }
+      }
+    },
+    "Speaking": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hablando"
+          }
+        }
+      }
+    },
+    "Speaking Speed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad de voz"
+          }
+        }
+      }
+    },
+    "Speech Language": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma de voz"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Step 1: Pair Your Glasses": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paso 1: Vincula tus gafas"
+          }
+        }
+      }
+    },
+    "Step 2: Enable Developer Mode": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paso 2: Activa el Modo de desarrollador"
+          }
+        }
+      }
+    },
+    "Step 3: Connect in VisionClaude": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paso 3: Conecta en Strix"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step 3: Connect in Strix"
+          }
+        }
+      }
+    },
+    "Stream: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video: %@"
+          }
+        }
+      }
+    },
+    "Strix cuenta los tokens que usas en este iPhone cada mes. No es el saldo de tu cuenta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix counts the tokens you use on this iPhone each month. It isn't your account balance."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix cuenta los tokens que usas en este iPhone cada mes. No es el saldo de tu cuenta."
+          }
+        }
+      }
+    },
+    "Strix es de Space Digital. No está afiliada a Meta, OpenAI ni Anthropic.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix is by Space Digital. It is not affiliated with Meta, OpenAI or Anthropic."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix es de Space Digital. No está afiliada a Meta, OpenAI ni Anthropic."
+          }
+        }
+      }
+    },
+    "Strix no identifica a nadie por su cara. Pide permiso antes de fotografiar a otros.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix doesn't identify anyone by their face. Ask before photographing others."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix no identifica a nadie por su cara. Pide permiso antes de fotografiar a otros."
+          }
+        }
+      }
+    },
+    "System Prompt": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrucciones del sistema"
+          }
+        }
+      }
+    },
+    "TTS Provider": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proveedor de voz"
+          }
+        }
+      }
+    },
+    "Talk, then tap again to send": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habla y toca otra vez para enviar"
+          }
+        }
+      }
+    },
+    "Tap \"Connect Glasses via Meta AI\" and approve VisionClaude in the Meta AI app": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca «Conectar gafas con Meta AI» y aprueba Strix en la app Meta AI"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap \"Connect Glasses via Meta AI\" and approve Strix in the Meta AI app"
+          }
+        }
+      }
+    },
+    "Tap Connect to establish a session": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca Conectar para iniciar una sesión"
+          }
+        }
+      }
+    },
+    "Tap to connect": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para conectar"
+          }
+        }
+      }
+    },
+    "Tap to interrupt": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para interrumpir"
+          }
+        }
+      }
+    },
+    "Tap to talk (or press the glasses button)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para hablar (o presiona el botón de las gafas)"
+          }
+        }
+      }
+    },
+    "Te escucho": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I'm listening"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te escucho"
+          }
+        }
+      }
+    },
+    "Test Connection": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar conexión"
+          }
+        }
+      }
+    },
+    "Test Home Assistant": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar Home Assistant"
+          }
+        }
+      }
+    },
+    "The OpenAI key isn't valid.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave de OpenAI no es válida."
+          }
+        }
+      }
+    },
+    "The first time, Meta AI asks for camera permission — tap Allow. Wear the glasses with the arms unfolded": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La primera vez, Meta AI pide permiso para usar la cámara: toca Permitir. Ponte las gafas con las patillas abiertas"
+          }
+        }
+      }
+    },
+    "Thinking": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensando"
+          }
+        }
+      }
+    },
+    "Thinking…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensando…"
+          }
+        }
+      }
+    },
+    "Toca aquí para ponerle su clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap here to add its key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca aquí para ponerle su clave"
+          }
+        }
+      }
+    },
+    "Toca aquí para ver qué se envía": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap here to see what is sent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca aquí para ver qué se envía"
+          }
+        }
+      }
+    },
+    "Toca aquí y acepta en Meta AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap here and accept in Meta AI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca aquí y acepta en Meta AI"
+          }
+        }
+      }
+    },
+    "Toca para conectar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to connect"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para conectar"
+          }
+        }
+      }
+    },
+    "Toca para probar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to test"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para probar"
+          }
+        }
+      }
+    },
+    "Toca un ojo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap an eye"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca un ojo"
+          }
+        }
+      }
+    },
+    "Toca y habla": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap and talk"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca y habla"
+          }
+        }
+      }
+    },
+    "Token rejected": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token rechazado"
+          }
+        }
+      }
+    },
+    "Troubleshooting": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solución de problemas"
+          }
+        }
+      }
+    },
+    "Try Home Assistant first": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar primero con Home Assistant"
+          }
+        }
+      }
+    },
+    "Tu PC está conectada": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your PC is connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu PC está conectada"
+          }
+        }
+      }
+    },
+    "Tu pregunta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your question"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu pregunta"
+          }
+        }
+      }
+    },
+    "Tu voz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your voice"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu voz"
+          }
+        }
+      }
+    },
+    "Turn Developer Mode ON for your glasses (it can switch off after Meta AI or firmware updates)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa el Modo de desarrollador para tus gafas (se puede desactivar después de actualizar Meta AI o el firmware)"
+          }
+        }
+      }
+    },
+    "Type a message": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir un mensaje"
+          }
+        }
+      }
+    },
+    "Tú decides": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You decide"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú decides"
+          }
+        }
+      }
+    },
+    "Una foto en cada pregunta. Gasta más batería.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A photo with every question. Uses more battery."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una foto en cada pregunta. Gasta más batería."
+          }
+        }
+      }
+    },
+    "Untitled Mode": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo sin nombre"
+          }
+        }
+      }
+    },
+    "Upload failed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falló la subida"
+          }
+        }
+      }
+    },
+    "Usa tu propia clave de %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use your own %@ key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa tu propia clave de %@"
+          }
+        }
+      }
+    },
+    "Usar mi PC en lugar de la clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use my PC instead of a key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar mi PC en lugar de la clave"
+          }
+        }
+      }
+    },
+    "Velocidad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speed"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad"
+          }
+        }
+      }
+    },
+    "Velocidad y nombre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speed and listening"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad y nombre"
+          }
+        }
+      }
+    },
+    "Ver la guía": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the guide"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver la guía"
+          }
+        }
+      }
+    },
+    "Ver privacidad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See privacy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver privacidad"
+          }
+        }
+      }
+    },
+    "Ver saldo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See balance"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver saldo"
+          }
+        }
+      }
+    },
+    "Vision Modes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modos de visión"
+          }
+        }
+      }
+    },
+    "VisionClaude will send what you say and what the glasses see to %@:%@. Only accept a code from your own dashboard.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix le va a mandar lo que digas y lo que vean las gafas a %1$@:%2$@. Acepta solo un código de tu propio dashboard."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strix will send what you say and what the glasses see to %@:%@. Only accept a code from your own dashboard."
+          }
+        }
+      }
+    },
+    "Voice": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz"
+          }
+        }
+      }
+    },
+    "Voice & Speech": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz y habla"
+          }
+        }
+      }
+    },
+    "Volver": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver"
+          }
+        }
+      }
+    },
+    "Voz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz"
+          }
+        }
+      }
+    },
+    "Vuelve aquí": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come back here"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuelve aquí"
+          }
+        }
+      }
+    },
+    "Waiting for wake word": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando la palabra de activación"
+          }
+        }
+      }
+    },
+    "Wake Word": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabra de activación"
+          }
+        }
+      }
+    },
+    "What Claude saw": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo que vio Claude"
+          }
+        }
+      }
+    },
+    "What is this?, Check condition, Read label": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Qué es esto?, Revisa el estado, Lee la etiqueta"
+          }
+        }
+      }
+    },
+    "Ya están conectadas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They're connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya están conectadas"
+          }
+        }
+      }
+    },
+    "You": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú"
+          }
+        }
+      }
+    },
+    "Your glasses need a Meta software update. Opening Meta AI…": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus gafas necesitan una actualización de software de Meta. Abriendo Meta AI…"
+          }
+        }
+      }
+    },
+    "away": {
+      "comment": "Connection route: the away host (e.g. Tailscale)",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fuera"
+          }
+        }
+      }
+    },
+    "e.g. Chef, Gardener, Tutor": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "p. ej. Chef, Jardinero, Tutor"
+          }
+        }
+      }
+    },
+    "home": {
+      "comment": "Connection route: the home host (local network)",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "casa"
+          }
+        }
+      }
+    },
+    "iPhone": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "iPhone / ElevenLabs": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "long-lived token": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "token de larga duración"
+          }
+        }
+      }
+    },
+    "o toca el micrófono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "or tap the microphone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o toca el micrófono"
+          }
+        }
+      }
+    },
+    "paste token": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pega el token"
+          }
+        }
+      }
+    },
+    "quedan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "left"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "quedan"
+          }
+        }
+      }
+    },
+    "server.tailnet.ts.net:8123": {
+      "shouldTranslate": false,
+      "localizations": {}
+    },
+    "sk-…": {
+      "shouldTranslate": false
+    },
+    "usados": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "used"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "usados"
+          }
+        }
+      }
+    },
+    "va a ChatGPT (OpenAI)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "goes to ChatGPT (OpenAI)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "va a ChatGPT (OpenAI)"
+          }
+        }
+      }
+    },
+    "va a Claude (Anthropic)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "goes to Claude (Anthropic)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "va a Claude (Anthropic)"
+          }
+        }
+      }
+    },
+    "y luego tu pregunta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "and then your question"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "y luego tu pregunta"
+          }
+        }
+      }
+    },
+    "y una foto, cuando hace falta ver": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "and a photo, when it needs to see"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "y una foto, cuando hace falta ver"
+          }
+        }
+      }
+    },
+    "«Oye %@, ¿qué es esto?»": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Hey %@, what is this?”"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Oye %@, ¿qué es esto?»"
+          }
+        }
+      }
+    },
+    "¿Conectar con esta computadora?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to this computer?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Conectar con esta computadora?"
+          }
+        }
+      }
+    },
+    "¿Empezar de nuevo?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start over?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Empezar de nuevo?"
+          }
+        }
+      }
+    },
+    "¿Lo oíste en las gafas?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did you hear it in the glasses?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Lo oíste en las gafas?"
+          }
+        }
+      }
+    },
+    "¿Te oíste? El micrófono va bien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did you hear yourself? The microphone works"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Te oíste? El micrófono va bien"
+          }
+        }
+      }
+    },
+    "“%@” is this iPhone, not your Mac. Enter your Mac's IP address in Settings → Host (shown on the dashboard).": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” es este iPhone, no tu PC. Escribe la IP de tu PC en Configuración → Host (aparece en el dashboard)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” is this iPhone, not your PC. Enter your PC's IP address in Settings → Host (shown on the dashboard)."
+          }
+        }
+      }
+    },
+    "No terminaste de entrar en ChatGPT.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You didn't finish signing in to ChatGPT."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No terminaste de entrar en ChatGPT."
+          }
+        }
+      }
+    },
+    "Tu cuenta no dio permiso para usar el plan. Hace falta ChatGPT Plus o Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your account didn't allow plan use. ChatGPT Plus or Pro is needed."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu cuenta no dio permiso para usar el plan. Hace falta ChatGPT Plus o Pro."
+          }
+        }
+      }
+    },
+    "Vuelve a entrar en ChatGPT desde Ajustes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to ChatGPT again from Settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuelve a entrar en ChatGPT desde Ajustes."
+          }
+        }
+      }
+    },
+    "Llegaste al límite de tu plan de ChatGPT. Revísalo en los ajustes de ChatGPT.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usage limit reached. Review your plan or this app's limit in ChatGPT settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegaste al límite de tu plan de ChatGPT. Revísalo en los ajustes de ChatGPT."
+          }
+        }
+      }
+    },
+    "la respuesta se cortó": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the answer was cut off"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la respuesta se cortó"
+          }
+        }
+      }
+    },
+    "no se abrió la página": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the page didn't open"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no se abrió la página"
+          }
+        }
+      }
+    },
+    "sin código": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin código"
+          }
+        }
+      }
+    },
+    "registro incompleto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "registration incomplete"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "registro incompleto"
+          }
+        }
+      }
+    },
+    "identidad no válida": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "identity not valid"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "identidad no válida"
+          }
+        }
+      }
+    },
+    "aleatorio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "random numbers failed"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aleatorio"
+          }
+        }
+      }
+    },
+    "Con tu membresía": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your membership"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tu membresía"
+          }
+        }
+      }
+    },
+    "Con tu clave": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tu clave"
+          }
+        }
+      }
+    },
+    "Sin conectar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not connected"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin conectar"
+          }
+        }
+      }
+    },
+    "Dot usa tu plan de ChatGPT. Puedes ver y limitar su uso en ChatGPT.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dot uses your ChatGPT plan. You can see and limit its use in ChatGPT."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dot usa tu plan de ChatGPT. Puedes ver y limitar su uso en ChatGPT."
+          }
+        }
+      }
+    },
+    "Ver uso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage usage"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver uso"
+          }
+        }
+      }
+    },
+    "Salir de ChatGPT": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign out of ChatGPT"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir de ChatGPT"
+          }
+        }
+      }
+    },
+    "Saliste en este iPhone. Quita también Strix en los ajustes de ChatGPT.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're signed out on this iPhone. Also remove Strix in ChatGPT settings."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saliste en este iPhone. Quita también Strix en los ajustes de ChatGPT."
+          }
+        }
+      }
+    },
+    "Esperando…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando…"
+          }
+        }
+      }
+    },
+    "Continuar con ChatGPT": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue with ChatGPT"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar con ChatGPT"
+          }
+        }
+      }
+    },
+    "Con tu ChatGPT Plus o Pro, sin pagar aparte. Tu contraseña la escribes en la página de OpenAI.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your ChatGPT Plus or Pro, no separate payment. You type your password on OpenAI's page."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tu ChatGPT Plus o Pro, sin pagar aparte. Tu contraseña la escribes en la página de OpenAI."
+          }
+        }
+      }
+    },
+    "Duet responde con el Claude Code de tu PC o servidor.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet answers with the Claude Code on your PC or server."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duet responde con el Claude Code de tu PC o servidor."
+          }
+        }
+      }
+    },
+    "Conectar mi PC o servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect my PC or server"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar mi PC o servidor"
+          }
+        }
+      }
+    },
+    "Con tu membresía de Claude, sin pagar aparte. Entras en tu cuenta en Claude Code, no en Strix.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your Claude membership, no separate payment. You sign in to your account in Claude Code, not in Strix."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tu membresía de Claude, sin pagar aparte. Entras en tu cuenta en Claude Code, no en Strix."
+          }
+        }
+      }
+    },
+    "Clave de API (opcional, de pago)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API key (optional, paid)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API (opcional, de pago)"
+          }
+        }
+      }
+    },
+    "Falta tu permiso o conectar a %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your permission is missing, or %@ isn't connected."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta tu permiso o conectar a %@."
+          }
+        }
+      }
+    },
+    "PC o servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PC or server"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PC o servidor"
+          }
+        }
+      }
+    },
+    "Para Duet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Duet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Duet"
+          }
+        }
+      }
+    },
+    "El iPhone y la PC deben usar el mismo Wi-Fi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The iPhone and the PC must use the same Wi-Fi."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El iPhone y la PC deben usar el mismo Wi-Fi."
+          }
+        }
+      }
+    },
+    "Dirección del servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server address"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección del servidor"
+          }
+        }
+      }
+    },
+    "Código del servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código del servidor"
+          }
+        }
+      }
+    },
+    "Funciona con la PC apagada. Usa un servidor tuyo, con tu propio Claude Code.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Works with the PC off. Use a server of yours, with your own Claude Code."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona con la PC apagada. Usa un servidor tuyo, con tu propio Claude Code."
+          }
+        }
+      }
+    },
+    "Tengo un servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I have a server"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tengo un servidor"
+          }
+        }
+      }
+    },
+    "Revisa la dirección del servidor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the server address"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisa la dirección del servidor"
+          }
+        }
+      }
+    },
+    "Cuando preguntas, tu pregunta y, si hace falta ver, una foto de las gafas. Dot las envía a OpenAI. Duet las envía a tu PC o servidor y de ahí a Anthropic, o directamente a Anthropic si usas una clave.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you ask, your question and, if seeing is needed, a photo from the glasses. Dot sends them to OpenAI. Duet sends them to your PC or server and from there to Anthropic, or straight to Anthropic if you use a key."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando preguntas, tu pregunta y, si hace falta ver, una foto de las gafas. Dot las envía a OpenAI. Duet las envía a tu PC o servidor y de ahí a Anthropic, o directamente a Anthropic si usas una clave."
+          }
+        }
+      }
+    },
+    "Con tu membresía de %@, sin otro pago": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your %@ membership, no other payment"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tu membresía de %@, sin otro pago"
+          }
+        }
+      }
+    },
+    "Toca aquí y usa tu membresía": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap here and use your membership"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca aquí y usa tu membresía"
+          }
+        }
+      }
+    },
+    "Aquí no se cuentan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not counted here"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquí no se cuentan"
+          }
+        }
+      }
+    },
+    "Say “Hey” and a name to choose who answers. Separate several names with commas. A button press with no name goes to the assistant under “No Name Said”. ChatGPT uses your ChatGPT plan. The OpenAI API key is optional and billed separately.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di «Oye» y un nombre para elegir quién contesta. Separa varios nombres con comas. Si aprietas el botón sin decir un nombre, contesta el asistente de «Sin nombre». ChatGPT usa tu plan de ChatGPT. La clave de la API de OpenAI es opcional y se cobra aparte."
+          }
+        }
+      }
+    },
+    "El chat se borra al cerrar la app o al tocar Nueva conversación. Tu acceso a ChatGPT y tus claves quedan en el llavero de este iPhone. Strix no ve tus contraseñas.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The chat is erased when you close the app or tap New conversation. Your ChatGPT access and your keys stay in this iPhone's Keychain. Strix never sees your passwords."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El chat se borra al cerrar la app o al tocar Nueva conversación. Tu acceso a ChatGPT y tus claves quedan en el llavero de este iPhone. Strix no ve tus contraseñas."
+          }
+        }
+      }
+    },
+    "Apaga la cámara en Ajustes o desconecta a Dot y Duet cuando quieras. Para retirar tu permiso, abre la guía y toca Ahora no.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off the camera in Settings or disconnect Dot and Duet at any time. To withdraw your permission, open the guide and tap Not now."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apaga la cámara en Ajustes o desconecta a Dot y Duet cuando quieras. Para retirar tu permiso, abre la guía y toca Ahora no."
+          }
+        }
+      }
+    },
+    "No se pudo preparar la conexión con las gafas. Cierra Strix y ábrela otra vez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The glasses connection couldn't be set up. Close Strix and open it again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo preparar la conexión con las gafas. Cierra Strix y ábrela otra vez."
+          }
+        }
+      }
+    },
+    "No llego a tu PC o servidor. Revisa que esté encendido y en la misma red.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I can't reach your PC or server. Check that it's on and on the same network."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No llego a tu PC o servidor. Revisa que esté encendido y en la misma red."
+          }
+        }
+      }
+    },
+    "The glasses never take pictures.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The glasses never take pictures."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las gafas nunca toman fotos."
+          }
+        }
+      }
+    },
+    "Looks when you ask (“what's this?”, “look”), then turns off.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looks when you ask (“what's this?”, “look”), then turns off."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira cuando se lo pides («¿qué es esto?», «mira») y luego se apaga."
+          }
+        }
+      }
+    },
+    "Sin fallos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No problems"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin fallos"
+          }
+        }
+      }
+    },
+    "Copiado": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        }
+      }
+    },
+    "Copiar informe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy report"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar informe"
+          }
+        }
+      }
+    },
+    "Borrar la lista": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear the list"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar la lista"
+          }
+        }
+      }
+    },
+    "Fallos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problems"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallos"
+          }
+        }
+      }
+    },
+    "Se queda en este iPhone. No incluye lo que dices, tus fotos ni tus claves.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stays on this iPhone. It doesn't include what you say, your photos or your keys."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se queda en este iPhone. No incluye lo que dices, tus fotos ni tus claves."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

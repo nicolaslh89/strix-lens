@@ -1,0 +1,23 @@
+// Defaults. Don't put your own values here: run ./setup.sh, or copy
+// Local.xcconfig.example to Local.xcconfig and edit that (git ignores it).
+
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.visionclaude
+
+// Bluetooth LE for control and Wi-Fi for the camera, as Meta asks of published apps.
+// Needs a paid Apple Developer Program team (Hotspot Configuration capability).
+VC_WIFI_STREAMING = YES
+CODE_SIGN_ENTITLEMENTS = ClaudeVision/ClaudeVision-WiFi.entitlements
+CODE_SIGN_STYLE = Automatic
+
+// From the Wearables Developer Center. 0 and blank only work in Meta AI's Developer Mode.
+META_APP_ID = 0
+META_CLIENT_TOKEN =
+
+#include? "Local.xcconfig"
+
+// Derived from VC_WIFI_STREAMING (after Local.xcconfig, so your choice wins). Info.plist lists this
+// Bonjour service: "_bonjour._tcp" turns on Meta's Wi-Fi video; the duplicate "_http._tcp" is a no-op.
+VC_BONJOUR_YES = _bonjour._tcp
+VC_BONJOUR_NO = _http._tcp
+VC_WIFI_BONJOUR_SERVICE = $(VC_BONJOUR_$(VC_WIFI_STREAMING))
