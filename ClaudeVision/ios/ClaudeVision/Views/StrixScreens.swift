@@ -316,7 +316,7 @@ struct StrixSettingsView: View {
         HStack(spacing: 6) {
             mode("auto", "bolt", "Auto")
             mode("always", "infinity", "Siempre")
-            mode("off", "camera.slash", "Apagada")
+            mode("off", "eye.slash", "Apagada")
         }
         .padding(6)
         .strixCard()

@@ -275,7 +275,7 @@ struct HomeView: View {
             words
             AssistantPicker(selected: selected, pick: choose)
             HStack(alignment: .top) {
-                smallAction(viewModel.config.cameraOff ? "camera.slash" : "camera",
+                smallAction(viewModel.config.cameraOff ? "eye.slash" : "camera",
                             viewModel.config.cameraOff ? "Cámara apagada" : (viewModel.glassesCameraOn ? "Cerrar cámara" : "Cámara")) {
                     toggleCamera()
                 }

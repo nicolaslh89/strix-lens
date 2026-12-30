@@ -100,7 +100,7 @@ struct StatusView: View {
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
             if throughPC {
-                Text("Aquí no se cuentan").font(.caption).foregroundStyle(Strix.muted).multilineTextAlignment(.center)
+                Text("Sin contar lo de tu PC").font(.caption).foregroundStyle(Strix.muted).multilineTextAlignment(.center)
             }
         }
         .padding(14)

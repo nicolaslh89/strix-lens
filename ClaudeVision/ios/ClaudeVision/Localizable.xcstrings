@@ -5340,22 +5340,6 @@
         }
       }
     },
-    "Aquí no se cuentan": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not counted here"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aquí no se cuentan"
-          }
-        }
-      }
-    },
     "Say “Hey” and a name to choose who answers. Separate several names with commas. A button press with no name goes to the assistant under “No Name Said”. ChatGPT uses your ChatGPT plan. The OpenAI API key is optional and billed separately.": {
       "localizations": {
         "es": {
@@ -5554,6 +5538,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se queda en este iPhone. No incluye lo que dices, tus fotos ni tus claves."
+          }
+        }
+      }
+    },
+    "Sin contar lo de tu PC": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not counting your PC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contar lo de tu PC"
           }
         }
       }
