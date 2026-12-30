@@ -21,6 +21,8 @@ Strix no ofrece entrar con una cuenta de Claude: Anthropic no lo permite en apps
 - Strix no tiene servidores propios. Lo que dices y tus fotos van solo al asistente que eliges.
 - La lista de fallos se queda en el iPhone y no incluye conversaciones, fotos ni claves.
 
+Política completa: [PRIVACY.md](PRIVACY.md).
+
 ## Compilar
 
 Necesitas un equipo de pago de Apple Developer, Xcode y [XcodeGen](https://github.com/yonaskolb/XcodeGen).
